@@ -1,0 +1,1 @@
+Readme inicial del curso autónomo para Rust
