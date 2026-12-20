@@ -7,6 +7,10 @@ name = "ejercicios-tema-00"
 version = "0.1.0"
 
 [[package]]
+name = "ejercicios-tema-01"
+version = "0.1.0"
+
+[[package]]
 name = "hola-rust"
 version = "0.1.0"
 
